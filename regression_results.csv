@@ -1,0 +1,31 @@
+study,dataset,dataset_observations,command,term,coefficient,standard_error,test_statistic,p_value_as_printed,ci_lower,ci_upper
+Fertility and labour supply,fertility.dta,254654,"reg weeksm1 morekids, robust",morekids,-5.386996,0.0871491,-61.81,0.0,-5.557806,-5.216186
+Fertility and labour supply,fertility.dta,254654,"ivregress 2sls weeksm1 (morekids = samesex), robust",morekids,-6.313685,1.274681,-4.95,0.0,-8.812013,-3.815357
+Fertility and labour supply,fertility.dta,254654,"ivregress 2sls weeksm1 agem1 black hispan othrace (morekids=samesex), robust",morekids,-5.821051,1.246386,-4.67,0.0,-8.263923,-3.378179
+Movie attendance and assaults,Movies.dta,516,"regress ln_assaults attend_v attend_m attend_n year* month* h* w*,robust",attend_v,-0.0033232,0.0009888,-3.36,0.001,-0.0052661,-0.0013802
+Movie attendance and assaults,Movies.dta,516,"ivregress 2sls ln_assaults (attend_v attend_m attend_n = pr_attend_v pr_attend_m pr_attend_n) year* month* h* w*,robust",attend_v,-0.0041114,0.00093,-4.42,0.0,-0.0059342,-0.0022886
+Movie attendance and assaults,Movies.dta,516,"ivregress 2sls ln_assaults (attend_v attend_m attend_n = attend_v_f attend_v_b attend_m_f attend_m_b attend_n_f attend_n_b) year* month* h* w*,robust",attend_v,-0.0030351,0.0018301,-1.66,0.097,-0.0066221,0.0005519
+Movie attendance and assaults,Movies.dta,516,"ivregress 2sls ln_assaults (attend_v attend_m attend_n = pr_attend_v pr_attend_m pr_attend_n attend_v_f attend_m_f attend_n_f attend_v_b attend_m_b attend_n_b) year* month* h* w*,robust",attend_v,-0.0041827,0.0009094,-4.6,0.0,-0.0059651,-0.0024003
+Workplace smoking restrictions,Smoking.dta,10000,"reg smoker smkban, robust",smkban,-0.0775583,0.008952,-8.66,0.0,-0.0951061,-0.0600106
+Workplace smoking restrictions,Smoking.dta,10000,"reg smoker smkban age age2 hsdrop hsgrad colsome colgrad black hispanic female, robust",smkban,-0.0472399,0.0089661,-5.27,0.0,-0.0648153,-0.0296645
+Workplace smoking restrictions,Smoking.dta,10000,probit smoker smkban age age2 hsdrop hsgrad colsome colgrad black hispanic female,smkban,-0.15863,0.0289964,-5.47,0.0,-0.2154619,-0.1017981
+Workplace smoking restrictions,Smoking.dta,10000,logit smoker smkban age age2 hsdrop hsgrad colsome colgrad black hispanic female,smkban,-0.2620287,0.0493088,-5.31,0.0,-0.3586721,-0.1653853
+Workplace smoking restrictions,Smoking.dta,10000,probit smoker age hispanic hsdrop smkban,smkban,-0.2195738,0.0281428,-7.8,0.0,-0.2747326,-0.164415
+Workplace smoking restrictions,Smoking.dta,10000,probit smoker age black female colgrad smkban,smkban,-0.2063781,0.028361,-7.28,0.0,-0.2619647,-0.1507915
+Workplace smoking restrictions,Smoking.dta,10000,regress smoker age hispanic hsdrop hsgrad colsome colgrad black female smkban,smkban,-0.0453435,0.008725,-5.2,0.0,-0.0624461,-0.0282408
+Workplace smoking restrictions,Smoking.dta,10000,logit smoker age hispanic hsdrop hsgrad colsome colgrad black female smkban,smkban,-0.2507347,0.0491647,-5.1,0.0,-0.3470956,-0.1543737
+Public policy and crime,Guns.dta,1173,"reg lvio shall, vce(cluster stateid)",shall,-0.4429646,0.1570184,-2.82,0.007,-0.7583452,-0.1275839
+Public policy and crime,Guns.dta,1173,"reg lvio shall $basevars, vce(cluster stateid)",shall,-0.3683869,0.113937,-3.23,0.002,-0.5972361,-0.1395378
+Public policy and crime,Guns.dta,1173,"xtreg lvio shall $basevars, fe vce(cluster stateid)",shall,-0.0461415,0.0417616,-1.1,0.275,-0.1300223,0.0377392
+Public policy and crime,Guns.dta,1173,"xtreg lvio shall $basevars $yr_vars, fe vce(cluster stateid)",shall,-0.0279935,0.0407168,-0.69,0.495,-0.1097757,0.0537886
+Public policy and crime,Guns.dta,1173,"reg lrob shall, vce(cluster stateid)",shall,-0.7733207,0.22523,-3.43,0.001,-1.225708,-0.320933
+Public policy and crime,Guns.dta,1173,"reg lrob shall $basevars, vce(cluster stateid)",shall,-0.5288202,0.1608765,-3.29,0.002,-0.8519501,-0.2056903
+Public policy and crime,Guns.dta,1173,"xtreg lrob shall $basevars, fe vce(cluster stateid)",shall,-0.0078189,0.0551653,-0.14,0.888,-0.1186217,0.1029838
+Public policy and crime,Guns.dta,1173,"xtreg lrob shall $basevars $yr_vars, fe vce(cluster stateid)",shall,0.0268298,0.0521753,0.51,0.609,-0.0779673,0.1316269
+Public policy and crime,Guns.dta,1173,"reg lmur shall, vce(cluster stateid)",shall,-0.4733725,0.1488674,-3.18,0.003,-0.7723815,-0.1743634
+Public policy and crime,Guns.dta,1173,"reg lmur shall $basevars, vce(cluster stateid)",shall,-0.3131735,0.0990416,-3.16,0.003,-0.5121045,-0.1142425
+Public policy and crime,Guns.dta,1173,"xtreg lmur shall $basevars, fe vce(cluster stateid)",shall,-0.06081,0.0369632,-1.65,0.106,-0.1350527,0.0134327
+Public policy and crime,Guns.dta,1173,"xtreg lmur shall $basevars $yr_vars, fe vce(cluster stateid)",shall,-0.0149524,0.0382403,-0.39,0.697,-0.0917603,0.0618556
+Employment callbacks,Names.dta,4870,"reg call_back black, robust",black,-0.0320329,0.007785,-4.11,0.0,-0.0472949,-0.0167708
+Employment callbacks,Names.dta,4870,"reg call_back black f_b, vce(robust)",black,-0.0382214,0.0116566,-3.28,0.001,-0.0610735,-0.0153693
+Employment callbacks,Names.dta,4870,"reg call_back black high h_b, vce(robust)",black,-0.0231023,0.0105901,-2.18,0.029,-0.0438636,-0.002341
